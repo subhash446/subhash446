@@ -61,7 +61,7 @@ A full-stack raw-material procurement intelligence platform that tracks market p
 
 [**Live Web Application →**](https://business-market-monitor.pages.dev/) · [**View repository →**](https://github.com/subhash446/ai-market-intelligence-agent)
 
-### 2. [Bellecure Website](https://bellecure.co.in)
+### 2. [Bellecure Web Application](https://bellecure.co.in)
 
 A business website for **Bellecure Agro Food & Co.**, a packaged drinking water brand. My resume records my role as **Full-Stack Developer (Volunteer)** from January to March 2026. The live website currently receives approximately **15 customer inquiries per day**.
 
