@@ -59,7 +59,7 @@ A full-stack raw-material procurement intelligence platform that tracks market p
 
 **Deployment:** Frontend on Cloudflare Pages · API on Render · Database on Aiven MySQL
 
-[**Live website →**](https://business-market-monitor.pages.dev/) · [**View repository →**](https://github.com/subhash446/ai-market-intelligence-agent)
+[**Live web Application →**](https://business-market-monitor.pages.dev/) · [**View repository →**](https://github.com/subhash446/ai-market-intelligence-agent)
 
 ### 2. [Bellecure Website](https://bellecure.co.in)
 
@@ -76,7 +76,7 @@ A business website for **Bellecure Agro Food & Co.**, a packaged drinking water 
 
 **Tech stack:** HTML5 · CSS3 · JavaScript · Tailwind CSS · Node.js · Express.js · MongoDB · Mongoose · Resend · Google Gemini API
 
-[**Live website →**](https://bellecure.co.in) · [**Source code →**](https://github.com/subhash446/Bellecure-Website)
+[**Live web Application →**](https://bellecure.co.in) · [**View repository →**](https://github.com/subhash446/Bellecure-Website)
 
 ### 3. [AI-Powered WhatsApp FAQ Assistant](https://github.com/subhash446/Whatsapp-AI-FAQ-Chatbot)
 
