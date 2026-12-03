@@ -36,34 +36,45 @@ I build practical web applications, backend APIs, database-backed workflows, and
 
 ## 🚀 Featured Projects
 
-### 1. [Business Market Monitor](https://github.com/subhash446/business-market-monitor)
+### 1. [AI Market Intelligence Agent](https://github.com/subhash446/ai-market-intelligence-agent)
 
-A business-focused market-monitoring platform designed to track raw-material prices, preserve price history, and turn configured price conditions into actionable email alerts.
+*(Previously Business Market Monitor · Release v3.2.0)*
+
+A full-stack raw-material procurement intelligence platform that tracks market prices, benchmarks supplier quotes, and turns market signals into grounded procurement recommendations.
 
 **Highlights**
-- Track materials and record historical price observations.
-- Configure price-above and price-below alert rules.
-- Evaluate price conditions and create alert events.
-- Send email notifications through SMTP and track delivery status.
-- Review historical price trends and market information through the dashboard.
-- Uses a layered backend with request validation, JWT-based authentication, parameterized SQL queries, and business-level data isolation.
+- Automated cron ingestion pipelines for EIA global crude benchmarks, Agmarknet Indian mandi prices, GNews, and live ECB USD/INR FX rates, plus idempotent CSV bulk price uploads.
+- Live USD/INR landed-cost import parity normalization and an auditable Procurement Savings ROI tracker (no double counting, no synthetic numbers).
+- 1–4 hop supply-chain impact graph built with MySQL recursive CTEs (`WITH RECURSIVE`).
+- Grounded Gemini API procurement recommendations (`ACCELERATE_PURCHASE`, `DELAY_PURCHASE`, `MAINTAIN_BUFFER`, `MONITOR_ONLY`) using Structured Data RAG: verified SQL data first, untrusted-data prompt-injection boundaries, strict JSON schema validation, and staleness downgrades.
+- Inventory-aware reorder engine (days-of-cover math, storage capping, and a `BUY_MINIMUM_BRIDGE` factory-uptime override) and news impact scoring feeding 14d/30d directional price bands.
+- Two-way WhatsApp Quote Copilot: deterministic supplier quote parser with benchmark/parity variance and counter-offer bands, a Meta WhatsApp Cloud API webhook with fail-closed HMAC-SHA256 verification and `wamid` idempotency, plus scheduled Email (Brevo) and WhatsApp alerts and morning digests.
+- Native Node `crypto` RS256 Google OAuth (cached Google JWKs) and 6-digit SHA-256 Email OTP login via Brevo (10-minute expiry, 45-second cooldown, 5-attempt lockout).
+- Multi-user workspace RBAC (`OWNER`, `PURCHASE_MANAGER`, `VIEWER`) with single-use SHA-256 invite tokens.
+- 36 idempotent MySQL migrations with a checksum-verified ledger and advisory locks, using raw parameterized SQL (no ORM).
+- 1,127+ automated tests (Jest backend tests and frontend SSR/unit tests) running in GitHub Actions CI (Node 20/22 matrix) with lint, build, and git hygiene checks, plus automated deployment to Render and Cloudflare Pages.
+- React 19 + Vite 8 frontend with a zero-dependency Obsidian-Zinc design system (WCAG AA contrast, deterministic SSR, 360px mobile parity) and interactive SVG chart scrubbing.
 
-**Tech stack:** JavaScript · Node.js · Express.js · MySQL · JWT · Nodemailer
+**Tech stack:** React · Vite · Node.js · Express.js · MySQL 8 · Google Gemini API · Meta WhatsApp Cloud API · Brevo · Google OAuth 2.0 · Jest · GitHub Actions
 
-[**Live website →**](https://business-market-monitor.pages.dev/) · [**View repository →**](https://github.com/subhash446/business-market-monitor)
+**Deployment:** Frontend on Cloudflare Pages · API on Render · Database on Aiven MySQL
+
+[**Live website →**](https://business-market-monitor.pages.dev/) · [**View repository →**](https://github.com/subhash446/ai-market-intelligence-agent)
 
 ### 2. [Bellecure Website](https://bellecure.co.in)
 
-A business website for **Bellecure Agro Food & Co.**, a packaged drinking water brand. My resume records my role as **Full-Stack Developer (Volunteer)** from January to March 2026.
+A business website for **Bellecure Agro Food & Co.**, a packaged drinking water brand. My resume records my role as **Full-Stack Developer (Volunteer)** from January to March 2026. The live website currently receives approximately **15 customer inquiries per day**.
 
 **Highlights**
 - Product showcase for 250 ml, 500 ml, and 1 L bottles.
-- Distributor inquiry workflow with client-side and server-side validation.
-- Google Gemini-powered customer-support assistant designed for English, Hindi, and Hinglish.
+- Customer and distributor inquiry workflows with client-side and server-side validation.
+- Email notifications through Resend and WhatsApp communication for inquiries.
+- Google Gemini-powered customer-support assistant for English, Hindi, and Hinglish, with fallback responses when the API is unavailable.
+- Diagnosed and fixed API, email-delivery, and quota issues to improve reliability.
 - REST APIs and MongoDB/Mongoose data storage for inquiries and chat interactions.
-- Email notifications, protected admin access, centralized error handling, and CORS configuration.
+- Protected admin access, centralized error handling, and CORS configuration.
 
-**Tech stack:** HTML5 · CSS3 · JavaScript · Tailwind CSS · Node.js · Express.js · MongoDB · Mongoose · Google Gemini API
+**Tech stack:** HTML5 · CSS3 · JavaScript · Tailwind CSS · Node.js · Express.js · MongoDB · Mongoose · Resend · Google Gemini API
 
 [**Live website →**](https://bellecure.co.in) · [**Source code →**](https://github.com/subhash446/Bellecure-Website)
 
